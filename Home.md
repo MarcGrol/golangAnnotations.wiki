@@ -81,7 +81,7 @@ It generates the following predictable code to handle all HTTP stuff.
 https://github.com/MarcGrol/golangAnnotations/wiki/Generated-code-to-handle-HTTP-request
 
 
-### Triggering the parse-generate process
+### Triggering our tool to parse-generate
 
 We use go's "go generate"-command to trigger our process for each package in a project.
 "go generate" looks for source code with a comment starting with "//go:generate" and executes the command that follows. In our case "golangAnnotations -input-dir .". This executes our program in a specific directory.
