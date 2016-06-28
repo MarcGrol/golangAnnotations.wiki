@@ -46,13 +46,13 @@ Example:
 
 When we parse this code, the golang's ast-library spits out something like this:  https://github.com/MarcGrol/golangAnnotations/wiki/Example-of-ast-tree.
 
-This big ast-tree is than transformed into a simplified intermediate representation. Coding this transformation was fairly tedious and is covered by solid unit tests.
+This big ast-tree is then transformed into a simplified intermediate representation. Coding this transformation was fairly tedious and is covered by solid unit tests.
 Currently the following constructs are recognized:
  - structs with their fields
  - operations and methods with their input and output params
  - interfaces  with their input and output params
 
-Resulting intermediate representation:
+This is the resulting intermediate representation (simplified):
 
     parsedSources := ParsedSources{
     	PackageName: "tourdefrance",
