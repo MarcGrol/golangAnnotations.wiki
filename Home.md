@@ -37,7 +37,7 @@ Example:
 
 ### Parsing
 
-When we parse this code, the ast-library spits out something like this:  https://github.com/MarcGrol/golangAnnotations/wiki/Example-of-ast-tree.
+When we parse this code, the golang's ast-library spits out something like this:  https://github.com/MarcGrol/golangAnnotations/wiki/Example-of-ast-tree.
 
 This big and rough ast-tree is than converted into the following simplified intermediate representation.
 Coding this transformation was fairly tedious and is covered by solid unit tests. See https://github.com/MarcGrol/golangAnnotations/tree/master/parser
