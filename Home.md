@@ -32,7 +32,8 @@ Consider the following piece of code:
 	}
 
 
-When we parse this code, the ast-library spits out something like this:  TODO(create doc and add add link).
+When we parse this code, the ast-library spits out something like this:  https://github.com/MarcGrol/golangAnnotations/wiki/Example-of-ast-tree.
+
 This big and rough ast-tree is than converted into the following simplified intermediate representation:
 
     parsedSources := ParsedSources{
