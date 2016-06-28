@@ -18,7 +18,7 @@ In both of these examples, the annotations are packed in regular comments. Conse
 
 ### Annotations
 It all starts with adding annotations your go source-code.
-I did not re-invent a new syntax for annotations. To make them easily recognizable, I made them look like Java annotations. 
+I did not re-invent a new syntax for go-annotations. To make them recognizable, I modelled them after Java annotations. 
 
 Example:
 
