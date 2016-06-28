@@ -79,17 +79,18 @@ Resulting intermediate representation:
 	}
  
 ### Code-generation
-Once we have a fully populated intermediate representation, we can feed it into a code-generator. This generator is based on go's "text/template"-library and understands our annotations. See: https://github.com/MarcGrol/golangAnnotations/tree/master/generator/rest
+Once we have a fully populated intermediate representation, we can feed it into a code-generator. This generator is based on go's "text/template"-library and understands our annotations.
 
 It generates the following predictable code to handle all HTTP stuff.
 https://github.com/MarcGrol/golangAnnotations/wiki/Generated-code-to-handle-HTTP-request
+In addition to this, it also creates helper-code to ease integration testing of your restfull-services.
 
 
 ### Triggering our tool to parse-generate
 
 We use go's "go generate"-command to trigger our process for each package in a project.
 "go generate" looks for source code with a comment starting with "//go:generate" and executes the command that follows. In our case "golangAnnotations -input-dir .". This executes our program in a specific directory.
-When no annotations are found or recognized, nothing happens.
+When no annotations are found or recognized, nothing happens. Of course the "golangAnnotations" cab also be called directly to trigger the process in a specific directory. 
 
 # Conclusion
 
