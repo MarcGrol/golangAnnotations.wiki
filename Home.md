@@ -18,7 +18,11 @@ In both of these examples, the annotations are packed in regular comments. Conse
 
 ### Annotations
 It all starts with adding annotations your go source-code.
-I did not re-invent a new syntax for go-annotations. To make them easily recognizable, I modelled them after Java annotations. Multiple annotations can be attached to a single construct.
+I did not re-invent a new syntax for go-annotations. To make them easily recognizable, I modelled them after Java annotations. They can be attached to the following constructs:
+ - structs and struct-fields
+ - operations and methods
+ - interfaces
+Multiple annotations can be attached to a single construct.
 
 Example:
 
