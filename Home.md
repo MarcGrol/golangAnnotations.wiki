@@ -18,8 +18,7 @@ In both of these examples, the annotations are packed in regular comments. Conse
 
 ### Annotations
 It all starts with adding annotations your go source-code.
-I did not re-invent a new syntax for annotations. To make them easily recognizable, I designed them look like  Java annotations. 
-New annotations can be added with few lines of code. See: https://github.com/MarcGrol/golangAnnotations/tree/master/generator/rest/restAnnotation
+I did not re-invent a new syntax for annotations. To make them easily recognizable, I made them look like Java annotations. 
 
 Example:
 
@@ -41,7 +40,7 @@ Example:
 When we parse this code, the ast-library spits out something like this:  https://github.com/MarcGrol/golangAnnotations/wiki/Example-of-ast-tree.
 
 This big and rough ast-tree is than converted into the following simplified intermediate representation.
-Make this conversion was fairly tedious and is backed by solid unit tests. See https://github.com/MarcGrol/golangAnnotations/tree/master/parser
+Coding this transformation was fairly tedious and is covered by solid unit tests. See https://github.com/MarcGrol/golangAnnotations/tree/master/parser
 
     parsedSources := ParsedSources{
     	PackageName: "anotherRestExample",
@@ -68,7 +67,7 @@ Make this conversion was fairly tedious and is backed by solid unit tests. See h
 	}
  
 ### Code-generation
-Once we have a fully populated intermediate representation, we can feed it into a code generator. This generator is based on go's text/template library and understands the annotations. See: https://github.com/MarcGrol/golangAnnotations/tree/master/generator/rest
+Once we have a fully populated intermediate representation, we can feed it into a code-generator. This generator is based on go's "text/template"-library and understands our annotations. See: https://github.com/MarcGrol/golangAnnotations/tree/master/generator/rest
 
 It generates the following predictable code to handle all HTTP stuff.
 https://github.com/MarcGrol/golangAnnotations/wiki/Generated-code-to-handle-HTTP-request
@@ -78,7 +77,7 @@ https://github.com/MarcGrol/golangAnnotations/wiki/Generated-code-to-handle-HTTP
 Go offers just enough facilities to create declarative annotations. 
 Now the hard work is done, new annotations/generators can be easily added.
 I consider the experiment a success and will continue to evolve the project.
-I challenge everybody to come up with other usefull annotations. I will help the implement the first few.
+I challenge everybody to come up with other useful annotations. I will help the implement the first few.
 
 
 
