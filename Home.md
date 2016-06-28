@@ -55,7 +55,7 @@ Currently the following constructs are recognized:
 Resulting intermediate representation:
 
     parsedSources := ParsedSources{
-    	PackageName: "anotherRestExample",
+    	PackageName: "tourdefrance",
    		Structs: []model.Struct{
 	        {
 	      	     DocLines:   []string{"// @RestService( path = "/api/tour" )"},
