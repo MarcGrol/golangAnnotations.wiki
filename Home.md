@@ -43,7 +43,7 @@ Example:
 
 ### Parsing
 
-When we parse this code, the golang's ast-library (see https://golang.org/pkg/go/ast/) spits out something like this:  https://github.com/MarcGrol/golangAnnotations/wiki/Example-of-ast-tree.
+When we parse this code, the golang's ast-library spits out something like this:  https://github.com/MarcGrol/golangAnnotations/wiki/Example-of-ast-tree.
 
 This big ast-tree is than transformed into a simplified intermediate representation.
 Currently the following constructs are recognized:
