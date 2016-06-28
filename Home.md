@@ -63,12 +63,12 @@ This is the resulting intermediate representation (simplified):
 	             Operations: []model.Operation{
 	                {
 	              	    DocLines:   []string{"// @RestOperation( method = "PUT", path = "/{year}/etappe/{etappeUid}"},
-			             Name:       "addEtappeResults",
-	              	    InputArgs:  model.Field{
+			            Name:       "addEtappeResults",
+	              	    InputArgs:  []model.Field{
 	              	        { Name: "year",      TypeName: "int" },
 	              	        { Name: "etappeUid", TypeName: "string" },
 	              	    },
-	              	    OutputArgs: model.Field{
+	              	    OutputArgs: []model.Field{
 	              	        { TypeName: "EtappeResult" },
 	              	        { TypeName: "error" },
 	              	    },
