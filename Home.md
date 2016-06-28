@@ -24,6 +24,8 @@ Example:
 
 	package tourdefrance
 
+	//go:generate golangAnnotations -input-dir .
+
 	// @RestService( path = "/api/tour" )
 	type TourService struct{}
 
@@ -46,7 +48,7 @@ Currently the following construct are recognized and converted:
  - operations and methods with their input and output params
  - interfaces  with their input and output params
 
-Resulting intermediate represenration:
+Resulting intermediate representation:
 
     parsedSources := ParsedSources{
     	PackageName: "anotherRestExample",
@@ -78,11 +80,18 @@ Once we have a fully populated intermediate representation, we can feed it into 
 It generates the following predictable code to handle all HTTP stuff.
 https://github.com/MarcGrol/golangAnnotations/wiki/Generated-code-to-handle-HTTP-request
 
+
+### Triggering the parse-generate process
+
+We use go's "go generate"-command to trigger our process for each package in a project.
+"go generate" looks for source code with a comment starting with "//go:generate" and executes the command that follows. In our case "golangAnnotations -input-dir .". This executes our program in a specific directory.
+When no annotations are found or recognized, nothing happens.
+
 # Conclusion
 
 Go offers just enough facilities to create declarative annotations. 
+I consider this experiment a success and will continue to evolve the project.
 Now the hard work is done, new annotations/generators can be easily added.
-I consider the experiment a success and will continue to evolve the project.
 I challenge everybody to come up with other useful annotations. I will help the implement the first few.
 
 
