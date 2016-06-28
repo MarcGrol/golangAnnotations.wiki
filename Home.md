@@ -41,6 +41,12 @@ When we parse this code, the golang's ast-library spits out something like this:
 
 This big and rough ast-tree is than converted into the following simplified intermediate representation.
 Coding this transformation was fairly tedious and is covered by solid unit tests. See https://github.com/MarcGrol/golangAnnotations/tree/master/parser
+Currently the following construct are recognized and converted:
+ - structs with their fields
+ - operations and methods with their input and output params
+ - interfaces  with their input and output params
+
+Resulting intermediate represenration:
 
     parsedSources := ParsedSources{
     	PackageName: "anotherRestExample",
