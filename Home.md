@@ -22,6 +22,7 @@ I did not re-invent a new syntax for go-annotations. To make them easily recogni
  - structs and struct-fields
  - operations and methods
  - interfaces
+
 Multiple annotations can be attached to a single construct.
 
 Example:
@@ -45,12 +46,11 @@ Example:
 
 When we parse this code, the golang's ast-library spits out something like this:  https://github.com/MarcGrol/golangAnnotations/wiki/Example-of-ast-tree.
 
-This big ast-tree is than transformed into a simplified intermediate representation.
+This big ast-tree is than transformed into a simplified intermediate representation. Coding this transformation was fairly tedious and is covered by solid unit tests.
 Currently the following constructs are recognized:
  - structs with their fields
  - operations and methods with their input and output params
  - interfaces  with their input and output params
-Coding this transformation was fairly tedious and is covered by solid unit tests.
 
 Resulting intermediate representation:
 
