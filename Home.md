@@ -18,7 +18,7 @@ In both of these examples, the annotations are packed in regular comments. Conse
 
 ### Annotations
 It all starts with adding annotations your go source-code.
-I did not re-invent a new syntax for go-annotations. To make them easily recognizable, I modelled them after Java annotations. 
+I did not re-invent a new syntax for go-annotations. To make them easily recognizable, I modelled them after Java annotations. Multiple annotations can be attached to a single construct.
 
 Example:
 
@@ -41,12 +41,12 @@ Example:
 
 When we parse this code, the golang's ast-library (see https://golang.org/pkg/go/ast/) spits out something like this:  https://github.com/MarcGrol/golangAnnotations/wiki/Example-of-ast-tree.
 
-This big and rough ast-tree is than converted into the following simplified intermediate representation.
-Coding this transformation was fairly tedious and is covered by solid unit tests. See https://github.com/MarcGrol/golangAnnotations/tree/master/parser
-Currently the following construct are recognized and converted:
+This big ast-tree is than transformed into a simplified intermediate representation.
+Currently the following constructs are recognized:
  - structs with their fields
  - operations and methods with their input and output params
  - interfaces  with their input and output params
+Coding this transformation was fairly tedious and is covered by solid unit tests.
 
 Resulting intermediate representation:
 
@@ -59,7 +59,7 @@ Resulting intermediate representation:
 	             Operations: []model.Operation{
 	                {
 	              	    DocLines:   []string{"// @RestOperation( method = "PUT", path = "/{year}/etappe/{etappeUid}"},
-					    Name:       "addEtappeResults",
+			    Name:       "addEtappeResults",
 	              	    InputArgs:  model.Field{
 	              	        { Name: "year",      TypeName: "int" },
 	              	        { Name: "etappeUid", TypeName: "string" },
