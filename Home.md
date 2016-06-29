@@ -54,7 +54,7 @@ This is the resulting intermediate representation (simplified):
 
     parsedSources := ParsedSources{
     	PackageName: "tourdefrance",
-   		Structs: []model.Struct{
+   	Structs:     []model.Struct{
 	        {
 	      	     DocLines:   []string{"// @RestService( path = "/api/tour" )"},
 	             Name:       "TourService",
