@@ -13,7 +13,7 @@ The go language does not support annotations as a first-class citizen. However t
  - https://clipperhouse.github.io/gen/
 
 In both of these examples, the annotations are packed inside regular comments. Consequently, the standard ast-library is used to parse the go source-code (including its special comments). A code-generator is then triggered to create additional source-code. 
-This generated code is just shipped with the rest of your code. One advantage of this approach is that the generated-code is not magical (like in Java) but easily readable and debuggable. 
+This generated code is just committed with the rest of your code. One advantage of this approach is that the generated-code is not magical (like in Java) but easily readable and debuggable. 
 
 ## Approach to create "jax-rs"-like annotations
 
