@@ -14,7 +14,7 @@ The go language does not support annotations as a first-class citizen. However t
 
 In both of these examples, the annotations are packed in regular comments. Consequently, the standard ast-library is used to parse the go source-code including its special comments. A code-generator is then triggered to create the missing boilerplate code. This generated code just becomes part of your application. One advantage of this approach is that the generated-code is not magical (like in Java) but easily readable and debuggable. 
 
-## My experiment
+## Approach
 
 ### Annotations
 It all starts with adding annotations your go source-code.
