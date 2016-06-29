@@ -1,4 +1,5 @@
 # Generated code that handles HTTP request and delegates to business-logic method
+        package tourdefrance
 
 	func (ts *TourService) HttpHandler(parentRouter *mux.Router) http.Handler {
 		subRouter := parentRouter.PathPrefix("/api/tour").Subrouter()
