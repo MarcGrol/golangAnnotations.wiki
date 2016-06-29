@@ -3,7 +3,7 @@
 ## Why
 
 Writing restfull-services in go is fairly cumbersome. Both with the standard http-library as with frameworks like gin-gonic you need to write quite some code to create a simple service. 
-Since I do like Java's jax-rs approach (using annotations), I was wondering if we can use the same declarative approach in go.
+Since I do like Java's "jax-rs" approach (using annotations), I was wondering if we can use the same declarative approach in go.
 This blog describes the experiment. The end result can be found at https://github.com/MarcGrol/golangAnnotations.
 
 ## Prior work
