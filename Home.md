@@ -53,8 +53,8 @@ Currently the following constructs are extracted from the ast:
 This is the resulting intermediate representation (simplified):
 
     parsedSources := ParsedSources{
-    	PackageName: "tourdefrance",
-   	Structs:     []model.Struct{
+        PackageName: "tourdefrance",
+        Structs:     []model.Struct{
 	        {
 	      	     DocLines:   []string{"// @RestService( path = "/api/tour" )"},
 	             Name:       "TourService",
