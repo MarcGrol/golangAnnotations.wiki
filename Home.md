@@ -70,10 +70,10 @@ This is the resulting intermediate representation (simplified):
 	              	        { TypeName: "EtappeResult" },
 	              	        { TypeName: "error" },
 	              	    },
-	                }
-	            }
-	        } 
-	    } 
+	                },
+	            },
+	        },
+	    },
 	}
  
 ### Code-generation
