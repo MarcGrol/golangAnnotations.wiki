@@ -12,14 +12,14 @@ The go language does not support annotations as a first-class citizen. However t
  - https://blog.golang.org/generate
  - https://clipperhouse.github.io/gen/
 
-In both of these examples, the annotations are packed in regular comments. Consequently, the standard ast-library is used to parse the go source-code including its special comments. A code-generator is then triggered to create the missing boilerplate code. 
-This generated code is shipped with the rest of your code. One advantage of this approach is that the generated-code is not magical (like in Java) but easily readable and debuggable. 
+In both of these examples, the annotations are packed inside regular comments. Consequently, the standard ast-library is used to parse the go source-code (including its special comments). A code-generator is then triggered to create additional source-code. 
+This generated code is just shipped with the rest of your code. One advantage of this approach is that the generated-code is not magical (like in Java) but easily readable and debuggable. 
 
-## Approach to create jax-rs like annotations
+## Approach to create "jax-rs"-like annotations
 
 ### Annotations
-It all starts with adding annotations to your go source-code.
-I did not re-invent a new syntax for go-annotations. To make them easily recognizable, they are modelled like Java annotations. Annotations can be attached to structs, functions, methods and interfaces.
+It all starts with adding annotations to our own go source-code.
+I did not re-invent a new syntax for go-annotations. To make the annotations easily recognizable, they are modelled like Java annotations. Annotations can be attached to structs, functions, methods and interfaces.
 
 Multiple annotations can be attached to a single construct.
 
