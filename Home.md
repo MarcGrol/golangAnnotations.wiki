@@ -80,7 +80,7 @@ This is the resulting intermediate representation (simplified):
 Once we have a fully populated intermediate representation, we can feed it into a code-generator. This generator is based on go's "text/template"-library and from the templates the annotations are accessible.
 
 Based on our rest-annotations the following predictable code is generated to handle all HTTP stuff.
-https://github.com/MarcGrol/golangAnnotations/wiki/Generated-code-to-handle-HTTP-request
+https://github.com/MarcGrol/golangAnnotations/wiki/example-of-generated-code
 In addition to this, also helper-code is generated to ease integration testing of your services over http.
 
 ### Triggering our tool to parse-generate
