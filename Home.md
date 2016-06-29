@@ -94,7 +94,7 @@ When no annotations are found or recognized, nothing happens. Of course the "gol
 Go offers just enough facilities to create declarative annotations. 
 I consider this experiment a success and will continue to evolve the project.
 Now the hard work is done, new annotations/generators can be easily added.
-I challenge everybody to come up with other useful annotations. I will help implement the first few.
+I challenge everybody to come up with other useful annotations. I will help implement them.
 
 
 
