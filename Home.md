@@ -85,8 +85,8 @@ In addition to this, also helper-code is generated to ease integration testing o
 
 ### Triggering our tool to parse-generate
 
-We use go's "go generate"-command to trigger our process for each package in a project.
-"go generate" looks for source code with a comment starting with "//go:generate" and executes the command that follows in the current directory. In our case this is our "golangAnnotations"-executable that parses and generates in the current directory.
+We use go's "go generate"-command to trigger our tool for each package in a project.
+"go generate" looks for source code with a comment starting with "//go:generate" and executes the command that follows in the current directory. In our case this is our "golangAnnotations"-executable that parses and generates for the current directory.
 When no annotations are found or recognized, nothing happens. Of course the "golangAnnotations" can also be called directly to trigger the process in a specific directory. 
 
 # Conclusion
