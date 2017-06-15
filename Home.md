@@ -81,7 +81,7 @@ Once we have a fully populated intermediate representation, we can feed it into 
 
 Based on our rest-annotations the following predictable code is generated to handle all HTTP stuff.
 https://github.com/MarcGrol/golangAnnotations/wiki/example-of-generated-code
-In addition to this, also helper-code is generated to ease integration testing of your services over http.
+In addition to this, also typestrong helper-code is generated to ease integration testing of your services over http.
 
 ### Triggering our tool to parse-generate
 
