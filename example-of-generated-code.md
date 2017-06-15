@@ -1,4 +1,4 @@
-// Generated automatically by golangAnnotations: do not edit manually
+```// Generated automatically by golangAnnotations: do not edit manually
 
 package rest
 
@@ -341,3 +341,4 @@ func markCyclistAbondoned(service *TourService) http.HandlerFunc {
 
 	}
 }
+```
