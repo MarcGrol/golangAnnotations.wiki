@@ -19,7 +19,7 @@ This generated code is just committed with the rest of your code. One advantage 
 
 ### Annotations
 It all starts with adding annotations to our own go source-code.
-I did not re-invent a new syntax for go-annotations. To make the annotations easily recognizable, the annotations are modelled like in Java. Annotations can be attached to structs, functions, methods and interfaces.
+I did not re-invent a new syntax for go-annotations. To make the annotations easily recognizable, the annotations are modelled like in Java. Annotations can be attached to structs, enums, functions, methods and interfaces.
 
 Multiple annotations can be attached to a single construct.
 
