@@ -35,7 +35,7 @@ Example:
 	type EtappeResult struct{ ... }
 
 	// @RestOperation( method = "PUT", path = "/{year}/etappe/{etappeUid}" )
-	func (ts *TourService) addEtappeResults(year int, etappeUid string, results EtappeResult) error {
+	func (ts *TourService) addEtappeResults(c context.Context, year int, etappeUid string, results EtappeResult) error {
 		return nil
 	}
 
