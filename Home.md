@@ -64,7 +64,7 @@ This is the resulting intermediate representation (simplified):
 			            Name:       "addEtappeResults",
 	              	    InputArgs:  []model.Field{
 	              	        { Name: "c",         TypeName: "context.Context" },
-                                { Name: "year",      TypeName: "int" },
+	              	        { Name: "year",      TypeName: "int" },
 	              	        { Name: "etappeUid", TypeName: "string" },
 	              	        { Name: "results",   TypeName: "EtappeResult" },
 	              	    },
