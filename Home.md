@@ -10,7 +10,7 @@ This blog describes the experiment. The end result can be found at https://githu
 
 The go language does not support annotations as a first-class citizen. However the makers of the language added just enough facilities to roll your own. Existing examples can be found here: 
  - https://blog.golang.org/generate
- - https://clipperhouse.github.io/gen/
+ - https://clipperhouse.com/gen/
 
 In the second example the annotations are packed inside regular comments. Consequently, the AST-library (from the go standard library) is used to parse the go source-code (including its special comments). A code-generator is then triggered to create additional source-code. 
 This generated code is just committed with the rest of your code. One advantage of this approach is that the generated-code is not some magical bytecode (like in Java) but easily readable and debuggable source-code. 
