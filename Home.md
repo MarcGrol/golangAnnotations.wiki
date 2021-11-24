@@ -53,31 +53,31 @@ Currently the following constructs are extracted from the ast:
 
 This is the resulting intermediate representation (simplified):
 
-`{`
-   `packageName: "tourdefrance",`
-   `structs: [`
-       `{`
-           `docLines: ["// @RestService( path = \"/api/tour\" )"],`
-           `name: "TourService",`
-           `operations: [`
-               `{`
-                   `DocLines: ["// @RestOperation( method = \"PUT\", `
-`path = \"/{year}/etappe/{etappeUid}\""],`
-                   `name: "addEtappeResults",`
-                   `inputArgs: [`
-                       `{name: "c", typeName: "context.Context"},`
-                       `{name: "year", typeName: "int"},`
-                       `{name: "etappeUid", typeName: "string"},`
-                       `{name: "results", typeName: "EtappeResult"}`
-                   `],`
-                   `outputArgs: [`
-                       `{typeName: "error"},`
-                   `],`
-               `}`
-           `]`
-       `}`
-   `]`
-`}`
+    {
+        packageName: "tourdefrance",
+        structs: [
+            {
+                docLines: ["// @RestService( path = \"/api/tour\" )"],
+                name: "TourService",
+                operations: [
+                    {
+                        DocLines: ["// @RestOperation( method = \"PUT\", path = \"/{year}/etappe/{etappeUid}\""],
+                        name: "addEtappeResults",
+                        inputArgs: [
+                            {name: "c", typeName: "context.Context"},
+                            {name: "year", typeName: "int"},
+                            {name: "etappeUid", typeName: "string"},
+                            {name: "results", typeName: "EtappeResult"}
+                        ],
+                        outputArgs: [
+                            {typeName: "error"},
+                        ],
+                    }
+                ]
+            }
+        ]
+    }
+
 
  
 ### Code-generation
