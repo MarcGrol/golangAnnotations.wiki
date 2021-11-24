@@ -61,7 +61,7 @@ This is the resulting intermediate representation (simplified):
                 name: "TourService",
                 operations: [
                     {
-                        DocLines: ["// @RestOperation( method = \"PUT\", path = \"/{year}/etappe/{etappeUid}\""],
+                        docLines: ["// @RestOperation( method = \"PUT\", path = \"/{year}/etappe/{etappeUid}\""],
                         name: "addEtappeResults",
                         inputArgs: [
                             {name: "c", typeName: "context.Context"},
