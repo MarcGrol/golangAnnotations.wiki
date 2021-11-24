@@ -25,64 +25,65 @@ Multiple annotations can be attached to a single construct.
 
 Example:
 
-package tourdefrance
+`package tourdefrance`
 
-// @RestService( path = "/api/tour" )
-type TourService struct{}
+`// @RestService( path = "/api/tour" )`
+`type TourService struct{}`
 
-type EtappeResult struct{ ... }
+`type EtappeResult struct{ ... }`
 
-// @RestOperation( method = "PUT", path = "/{year}/etappe/{etappeUid}" )
-func (ts *TourService) addEtappeResults(c context.Context, year int, 
-etappeUid string, results EtappeResult) error {
-return nil
-}
+`// @RestOperation( method = "PUT", path = "/{year}/etappe/{etappeUid}" )`
+`func (ts *TourService) addEtappeResults(c context.Context, year int, `
+`etappeUid string, results EtappeResult) error {`
+`return nil`
+`}`
 
 
 ### Parsing
 
-When we parse this code, the golang's ast-library spits out something like this:  https://github.com/MarcGrol/golangAnnotations/wiki/Example-of-ast-tree.
+When we parse this code, the golang's ast-library spits out something like this:  [Example](https://github.com/MarcGrol/golangAnnotations/wiki/Example-of-ast-tree.)
 
 This hairy ast-tree is then transformed into a simplified intermediate representation. Coding this transformation was fairly tedious and is covered by solid unit tests.
 Currently the following constructs are extracted from the ast:
  - structs with their fields
+ - enumerations with their literals
  - functions and methods with their input and output params
- - interfaces with their input- and output params
+ - interfaces with operations, with their input- and output params
 
 This is the resulting intermediate representation (simplified):
 
-{
-   packageName: "tourdefrance",
-   structs: [
-       {
-           docLines: ["// @RestService( path = \"/api/tour\" )"],
-           name: "TourService",
-           operations: [
-               {
-                   DocLines: ["// @RestOperation( method = \"PUT\", 
-path = \"/{year}/etappe/{etappeUid}\""],
-                   name: "addEtappeResults",
-                   inputArgs: [
-                       {name: "c", typeName: "context.Context"},
-                       {name: "year", typeName: "int"},
-                       {name: "etappeUid", typeName: "string"},
-                       {name: "results", typeName: "EtappeResult"}
-                   ],
-                   outputArgs: [
-                       {typeName: "error"},
-                   ],
-               }
-           ]
-       }
-   ]
-}
+`{`
+   `packageName: "tourdefrance",`
+   `structs: [`
+       `{`
+           `docLines: ["// @RestService( path = \"/api/tour\" )"],`
+           `name: "TourService",`
+           `operations: [`
+               `{`
+                   `DocLines: ["// @RestOperation( method = \"PUT\", `
+`path = \"/{year}/etappe/{etappeUid}\""],`
+                   `name: "addEtappeResults",`
+                   `inputArgs: [`
+                       `{name: "c", typeName: "context.Context"},`
+                       `{name: "year", typeName: "int"},`
+                       `{name: "etappeUid", typeName: "string"},`
+                       `{name: "results", typeName: "EtappeResult"}`
+                   `],`
+                   `outputArgs: [`
+                       `{typeName: "error"},`
+                   `],`
+               `}`
+           `]`
+       `}`
+   `]`
+`}`
 
  
 ### Code-generation
 Once we have a fully populated intermediate representation, we can feed it into a code-generator. This generator is based on go's "text/template"-library and from the templates the annotations are accessible.
 
 Based on our rest-annotations the following predictable code is generated to handle all HTTP stuff.
-https://github.com/MarcGrol/golangAnnotations/wiki/example-of-generated-code
+[Example](https://github.com/MarcGrol/golangAnnotations/wiki/example-of-generated-code)
 In addition to this, typestrong helper-code is generated to ease integration testing of your services over http.
 
 ### Triggering our tool to parse-generate
