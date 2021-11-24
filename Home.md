@@ -12,7 +12,7 @@ The go language does not support annotations as a first-class citizen. However t
  - https://blog.golang.org/generate
  - https://clipperhouse.github.io/gen/
 
-In the second example the annotations are packed inside regular comments. Consequently, the standard AST-library is used to parse the go source-code (including its special comments). A code-generator is then triggered to create additional source-code. 
+In the second example the annotations are packed inside regular comments. Consequently, the AST-library (from the go standard library) is used to parse the go source-code (including its special comments). A code-generator is then triggered to create additional source-code. 
 This generated code is just committed with the rest of your code. One advantage of this approach is that the generated-code is not some magical bytecode (like in Java) but easily readable and debuggable source-code. 
 
 ## Our approach to create "jax-rs"-like annotations
@@ -35,7 +35,7 @@ Example:
     // @RestOperation( method = "PUT", path = "/{year}/etappe/{etappeUid}" )
     func (ts *TourService) addEtappeResults(c context.Context, year int,
                                         etappeUid string, results EtappeResult) error {
-        ....
+        // ...
         return nil
     }
 
@@ -85,7 +85,7 @@ Once we have a fully populated intermediate representation, we can feed it into 
 
 Based on our rest-annotations the following predictable code is generated to handle all HTTP stuff.
 [Example](https://github.com/MarcGrol/golangAnnotations/wiki/example-of-generated-code)
-In addition to this, typestrong helper-code is generated to ease integration testing of your services over http.
+In addition to this, type-strong helper-code is generated to ease integration testing of your services over http.
 
 ### Triggering our tool to parse-generate
 
