@@ -25,18 +25,19 @@ Multiple annotations can be attached to a single construct.
 
 Example:
 
-`package tourdefrance`
-
-`// @RestService( path = "/api/tour" )`
-`type TourService struct{}`
-
-`type EtappeResult struct{ ... }`
-
-`// @RestOperation( method = "PUT", path = "/{year}/etappe/{etappeUid}" )`
-`func (ts *TourService) addEtappeResults(c context.Context, year int, `
-`etappeUid string, results EtappeResult) error {`
-`return nil`
-`}`
+    package tourdefrance
+    
+    // @RestService( path = "/api/tour" )
+    type TourService struct{}
+    
+    type EtappeResult struct{ ... }
+    
+    // @RestOperation( method = "PUT", path = "/{year}/etappe/{etappeUid}" )
+    func (ts *TourService) addEtappeResults(c context.Context, year int,
+                                        etappeUid string, results EtappeResult) error {
+        ....
+        return nil
+    }
 
 
 ### Parsing
