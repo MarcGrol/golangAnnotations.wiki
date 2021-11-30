@@ -8,7 +8,7 @@ import (
 	"net/http"
 	"strconv"
 
-	"golang.org/x/net/context"
+	"context"
 
 	"github.com/Duxxie/platform/backend/lib/ctx"
 	"github.com/Duxxie/platform/backend/lib/errorhandling"
