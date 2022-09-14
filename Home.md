@@ -46,7 +46,7 @@ When we parse this code, the golang's ast-library spits out something like this:
 
 This hairy ast-tree is then transformed into a simplified intermediate representation. Coding this transformation was fairly tedious and is covered by solid unit tests.
 Currently the following constructs are extracted from the ast:
- - structs with their fields
+ - structs with their fields and methods
  - enumerations with their literals
  - functions and methods with their input and output params
  - interfaces with operations, with their input- and output params
